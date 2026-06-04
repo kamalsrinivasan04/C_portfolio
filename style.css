@@ -1,0 +1,254 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:  black;
+    color: white;
+    
+}
+.BG-image {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;  
+}
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;    
+  object-fit: cover;     
+  display: block;
+  margin: auto;
+  margin-bottom: 20px;
+}
+.Tag {
+    font-size: 1.2em;
+    color: #aaa;
+    margin-bottom: 40px;
+}
+button {
+    padding: 12px;
+    background: #7F77DD;     
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+footer{
+    text-align: center;
+    padding: 20px 0;
+}
+#about-me{
+    background: #252525;
+    text-align: center;
+    padding: 10px 100px;
+    padding-bottom: 40px;
+
+}
+#about-me h2{
+    padding: 20px;
+    font-size: 2em;
+
+}
+   
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #252525;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 1.5rem;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+nav a {
+    color: white;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #7F77DD;
+    transition: 0.3s;
+}
+#home{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 0px;
+    min-height: 90vh;
+    padding-bottom: 150px;
+    font-size: 1.5em;
+}
+.s-list {
+    display: flex;
+    justify-content: center;
+}
+#skills{
+    padding: 40px 0;
+    margin-top: 40px;
+}
+#skills h2{
+    text-align: center;
+    padding-bottom: 20px;
+    font-size: 2em;
+}
+
+ul li {
+    display:inline-block;
+    margin: 30px 20px;
+    border: 1px solid white;
+    padding: 20px 20px;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.project1, .project2, .project3{
+    padding: 0px 10px;
+}
+#projects{
+    background: #252525;
+}
+#projects h2{
+    text-align: center;
+    padding: 20px 0px;
+    font-size: 2em;
+}
+.projects-list {
+    display: flex;
+    padding: 20px 20px;
+
+}
+.projecthead {
+    font-size: 1.5em;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0px;
+    margin-bottom: 20px;
+
+}
+#experience{
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+#experience h2{
+    padding: 20px;
+    font-size: 2em;
+}
+#experience h3{
+    text-align: center;
+    padding: 0px;
+}
+
+#contact{
+    text-align: center;
+    background: #252525;
+}
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+.icon-link {
+    color: #7F77DD;
+    font-size: 1.5em;
+    text-decoration: none;
+}
+#Form{
+    background: #252525;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+#contact h2{
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+#Form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+#Form label {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+#Form input,
+#Form textarea {
+    padding: 10px 14px;
+    border: 1px solid #444;
+    border-radius: 6px;
+    background: #1a1a1a;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+}
+
+#Form textarea:focus {
+    border-color: white;   
+    transition: border-color 0.3s;
+}
+
+#Form button {
+    padding: 12px;
+    background: #7F77DD;     
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+#Form button:hover {
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+.fa-envelope:hover { color: white; } 
+.fa-github:hover { color: white; }  
+.fa-phone:hover { color: white; }   
+.fa-linkedin:hover { color: white; }
+
+#home, #about-me, #skills, #projects, #experience, #contact {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    scroll-margin-top: 100px;
+}
